@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","772","@api POST Request-create data","","2026-12-09","passed","2026-12-09","","apidemo.spec.js","",""
+"","16420","@web browser context playwright test","","2026-12-09","passed","2026-12-09","","uibasics.spec.js","",""
+"","778","@api get request-retrieve data","","2026-12-09","passed","2026-12-09","","apidemo.spec.js","",""
+"","47808","@web clientapp Login","","2026-12-09","passed","2026-12-09","","clientapp.spec.js","",""
